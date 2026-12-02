@@ -1,0 +1,16 @@
+.DS_Store
+*.tmp
+
+# C++ build products
+build/
+build-coverage/
+
+# Go build products
+build/go-dbms
+task2/go/test_results.txt
+task2/go/benchmark_results.txt
+task3/go/dbms
+__debug_bin*
+
+# clang static analyzer output
+*.plist
